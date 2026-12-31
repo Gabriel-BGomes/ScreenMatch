@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8c7415db-7535-482d-ad83-4957237416e6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/ScreenmatchApplicationSemWeb.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/config/CorsConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/controller/SerieControler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/dto/SerieDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/Categoria.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/Episodio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/Serie.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/repository/SerieRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/ConsultaGemini.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/ScreenmatchApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/ScreenmatchApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosEpisodio.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosEpisodio.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosSerie.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosSerie.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosTemporada.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/model/DadosTemporada.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/principal/Principal.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/principal/Principal.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/ConsumoApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/ConsumoApi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/ConverteDados.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/ConverteDados.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/IConverteDados.java" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/java/br/com/alura/screenmatch/service/IConverteDados.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/screenmatch/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/screenmatch/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/Gabriel/Desktop/screenmatch" value="3L4elP0WJUz0wRNWZsnSrSB9poY" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Gabriel-BGomes&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Gabriel-BGomes/screenmatch-sem-web.git&quot;,
+    &quot;accountId&quot;: &quot;d0ad7c1d-3bcc-4955-8eaa-6c8faacec765&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3L4AeuAlqwuzQfcLkezIyrlV81H" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Screenmatch.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ScreenmatchApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ScreenmatchApplicationSemWeb.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Gabriel/Desktop/back-end ScreenMatch&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.lookFeel&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="br.com.alura.screenmatch" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.Screenmatch">
+    <configuration name="Screenmatch" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="br.com.alura.screenmatch.ScreenmatchApplication" />
+      <module name="screenmatch" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ScreenmatchApplicationSemWeb" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="br.com.alura.screenmatch.ScreenmatchApplicationSemWeb" />
+      <module name="screenmatch" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="br.com.alura.screenmatch.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.ScreenmatchApplicationSemWeb" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8c7415db-7535-482d-ad83-4957237416e6" name="Changes" comment="" />
+      <created>1792703064940</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792703064940</updated>
+    </task>
+    <servers />
+  </component>
+</project>

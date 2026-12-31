@@ -8,13 +8,13 @@ import java.net.http.HttpResponse;
 
 public class ConsumoApi {
 
-    public String obterDados(String url) {
+    public String obterDados(String endereco) {
         HttpClient client = HttpClient.newHttpClient();
         HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(url))
+                .uri(URI.create(endereco))
                 .build();
         HttpResponse<String> response = null;
-        try{
+        try {
             response = client
                     .send(request, HttpResponse.BodyHandlers.ofString());
         } catch (IOException e) {
@@ -22,8 +22,8 @@ public class ConsumoApi {
         } catch (InterruptedException e) {
             throw new RuntimeException(e);
         }
+
         String json = response.body();
         return json;
-
     }
 }
